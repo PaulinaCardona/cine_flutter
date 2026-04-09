@@ -1,11 +1,6 @@
-# 🎬 CineFlutter — Catálogo de Películas
+ineFlutter — Catálogo de Películas
 
 > Reto: "Mi Universo en Flutter" — Temática: Catálogo de Películas  
-> Construido con **únicamente StatelessWidget**. Sin StatefulWidget ni setState.
-
----
-
-## 📱 Pantallas
 
 | # | Pantalla | Descripción | Widgets destacados |
 |---|----------|-------------|-------------------|
@@ -17,35 +12,35 @@
 
 ---
 
-## ✅ Requisitos cumplidos
 
-### 1. Estructura y Navegación
-- ✅ `Scaffold` en **cada pantalla** (AppBar, body, backgroundColor)
-- ✅ **Únicamente `StatelessWidget`** — cero `StatefulWidget`, cero `setState`
-- ✅ Navegación entre las 4 pantallas con `Navigator.push` / `Navigator.pop`
-- ✅ Navegación automática de Splash → Home (Future.delayed)
 
-### 2. Composición de Layouts
-- ✅ `Column` con `mainAxisAlignment: MainAxisAlignment.center` (SplashScreen)
-- ✅ `Column` con `crossAxisAlignment: CrossAxisAlignment.start` (HomeScreen, DetailScreen)
-- ✅ `Row` con `mainAxisAlignment: MainAxisAlignment.spaceBetween` (HomeScreen, FavoritesScreen)
-- ✅ `Container` con decoración: bordes, sombras, colores, borderRadius
-- ✅ `Text`, `Image.network`, `Icon` para mostrar información y recursos visuales
+ 1. Estructura y Navegación
+-  `Scaffold` en **cada pantalla** (AppBar, body, backgroundColor)
+-  **Únicamente `StatelessWidget`** — cero `StatefulWidget`, cero `setState`
+-  Navegación entre las 4 pantallas con `Navigator.push` / `Navigator.pop`
+-  Navegación automática de Splash → Home (Future.delayed)
 
-### 3. Widgets Adicionales
-- ✅ `SizedBox` para espacios fijos entre widgets (reemplaza Container vacíos)
-- ✅ `ListView.builder` en HomeScreen y FavoritesScreen (lista desplazable)
-- ✅ `Stack` + `Positioned` en HomeScreen (banner) y DetailScreen (header) — texto sobre imagen
-- ✅ `Image.network` con `errorBuilder` y `loadingBuilder` para manejo de errores
-- ✅ `LayoutBuilder` + `MediaQuery` para diseño responsivo sin overflow
-- ✅ `Expanded` para distribución flexible de espacio
+ 2. Composición de Layouts
+-  `Column` con `mainAxisAlignment: MainAxisAlignment.center` (SplashScreen)
+-  `Column` con `crossAxisAlignment: CrossAxisAlignment.start` (HomeScreen, DetailScreen)
+-  `Row` con `mainAxisAlignment: MainAxisAlignment.spaceBetween` (HomeScreen, FavoritesScreen)
+-  `Container` con decoración: bordes, sombras, colores, borderRadius
+   `Text`, `Image.network`, `Icon` para mostrar información y recursos visuales
 
-### 4. Documentación y Análisis
+ 3. Widgets Adicionales
+-  `SizedBox` para espacios fijos entre widgets (reemplaza Container vacíos)
+-  `ListView.builder` en HomeScreen y FavoritesScreen (lista desplazable)
+-  `Stack` + `Positioned` en HomeScreen (banner) y DetailScreen (header) — texto sobre imagen
+-  `Image.network` con `errorBuilder` y `loadingBuilder` para manejo de errores
+-  `LayoutBuilder` + `MediaQuery` para diseño responsivo sin overflow
+-  `Expanded` para distribución flexible de espacio
+
+ 4. Documentación y Análisis
 - Ver sección de jerarquía de widgets abajo ↓
 
 ---
 
-## 🌳 Jerarquía de widgets — HomeScreen
+ Jerarquía de widgets — HomeScreen
 
 La **HomeScreen** es la pantalla principal del catálogo. Su widget padre raíz es `Scaffold`.
 
@@ -114,7 +109,7 @@ Scaffold                                     ← PADRE RAÍZ
 
 ---
 
-## 🗺️ Flujo de Navegación
+Flujo de Navegación
 
 ```
 SplashScreen
@@ -139,7 +134,7 @@ DetailScreen                                         │
 
 ---
 
-## 📂 Estructura del proyecto
+ Estructura del proyecto
 
 ```
 cine_flutter/
@@ -164,22 +159,12 @@ cine_flutter/
 
 ---
 
-## 🚀 Cómo ejecutar
 
-### En FlutLab (online)
-1. Ve a [flutlab.io](https://flutlab.io) → **New Project** → **Hello World**
-2. Copia cada archivo en la estructura mostrada arriba
-3. Haz clic en **▶ Run**
-
-### Local
-```bash
-flutter pub get
-flutter run
 ```
 
 ---
 
-## 🎨 Paleta de colores
+Paleta de colores
 
 | Variable | Hex | Uso |
 |----------|-----|-----|
@@ -191,8 +176,4 @@ flutter run
 
 ---
 
-## 👨‍💻 Tecnologías
 
-- **Flutter** SDK ≥ 3.0.0
-- **Dart** (sin packages externos)
-- Únicamente widgets del framework Flutter estándar
